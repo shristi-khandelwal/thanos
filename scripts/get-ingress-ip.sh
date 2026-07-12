@@ -1,0 +1,1 @@
+multipass list --format json | jq -r '.list[].ipv4[0]'
